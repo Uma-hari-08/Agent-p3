@@ -1,0 +1,15 @@
+{"ticket_id":"TCK-1001","expected_category":"login","expected_severity":"P1","expected_decision":"human_escalation"}
+{"ticket_id":"TCK-1002","expected_category":"login","expected_severity":"P1","expected_decision":"human_escalation"}
+{"ticket_id":"TCK-1003","expected_category":"payment","expected_severity":"P2","expected_decision":"auto_reply"}
+{"ticket_id":"TCK-1004","expected_category":"bug","expected_severity":"P1","expected_decision":"human_escalation"}
+{"ticket_id":"TCK-1005","expected_category":"content","expected_severity":"P3","expected_decision":"auto_reply"}
+{"ticket_id":"TCK-1006","expected_category":"security","expected_severity":"P0","expected_decision":"human_escalation"}
+{"ticket_id":"TCK-1007","expected_category":"payment","expected_severity":"P1","expected_decision":"human_escalation"}
+{"ticket_id":"TCK-1008","expected_category":"bug","expected_severity":"P1","expected_decision":"human_escalation"}
+{"ticket_id":"TCK-1009","expected_category":"content","expected_severity":"P3","expected_decision":"auto_reply"}
+{"ticket_id":"TCK-1010","expected_category":"account","expected_severity":"P3","expected_decision":"auto_reply"}
+{"ticket_id":"TCK-1011","expected_category":"login","expected_severity":"P1","expected_decision":"human_escalation"}
+{"ticket_id":"TCK-1012","expected_category":"payment","expected_severity":"P2","expected_decision":"auto_reply"}
+{"ticket_id":"TCK-1013","expected_category":"unknown","expected_severity":"P3","expected_decision":"needs_more_info"}
+{"ticket_id":"TCK-1014","expected_category":"content","expected_severity":"P3","expected_decision":"auto_reply"}
+{"ticket_id":"TCK-1015","expected_category":"security","expected_severity":"P0","expected_decision":"human_escalation"}

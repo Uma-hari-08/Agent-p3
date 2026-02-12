@@ -1,0 +1,13 @@
+{
+  "ticket_id": "TCK-1001",
+  "user_id_hash": "2f4c9a1b8d77cc11",
+  "timestamp": "2026-02-05T09:15:00Z",
+  "free_text": "I cannot login. OTP not coming.",
+  "app_version": "2.7.1",
+  "platform": "android",
+  "locale": "en-GB",
+  "exam_context": "PLAB",
+  "module": "Cardiology",
+  "user_events": [],
+  "logs": []
+}

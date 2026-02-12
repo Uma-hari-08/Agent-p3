@@ -1,0 +1,20 @@
+{"id":"KB-LOGIN-001","title":"OTP not received","content":"Ask user to check spam folder, confirm contact details, and retry after 2 minutes.","tags":["login","otp","auth"]}
+{"id":"KB-LOGIN-002","title":"Invalid credentials","content":"Ask user to reset password and ensure correct email is used.","tags":["login","password"]}
+{"id":"KB-LOGIN-003","title":"Account locked","content":"Unlock account after verifying identity.","tags":["login","account"]}
+{"id":"KB-PAY-001","title":"Duplicate charge","content":"Verify transactions and issue refund within 5–7 business days.","tags":["payment","refund"]}
+{"id":"KB-PAY-002","title":"Payment failed","content":"Ask user to retry with another payment method.","tags":["payment"]}
+{"id":"KB-PAY-003","title":"Subscription not active","content":"Confirm payment status and activate manually if needed.","tags":["payment","subscription"]}
+{"id":"KB-BUG-001","title":"App crash","content":"Update app, clear cache, and retry. Collect logs if issue persists.","tags":["bug","crash"]}
+{"id":"KB-BUG-002","title":"Screen freeze","content":"Force close app and restart device.","tags":["bug","freeze"]}
+{"id":"KB-BUG-003","title":"Slow loading","content":"Check internet connection and retry.","tags":["bug","performance"]}
+{"id":"KB-CONTENT-001","title":"Incorrect question","content":"Flag question for review and provide corrected answer.","tags":["content"]}
+{"id":"KB-CONTENT-002","title":"Wrong explanation","content":"Update explanation in content management system.","tags":["content"]}
+{"id":"KB-CONTENT-003","title":"Video mismatch","content":"Assign content team to verify and correct video.","tags":["content"]}
+{"id":"KB-ACCOUNT-001","title":"Change email","content":"Verify identity and update email in account settings.","tags":["account"]}
+{"id":"KB-ACCOUNT-002","title":"Delete account","content":"Confirm request and remove account within 7 days.","tags":["account"]}
+{"id":"KB-SEC-001","title":"Suspicious login","content":"Force password reset and review recent login activity.","tags":["security"]}
+{"id":"KB-SEC-002","title":"Account hacked","content":"Lock account, reset password, and investigate logs.","tags":["security"]}
+{"id":"KB-GEN-001","title":"General troubleshooting","content":"Ask user to restart app and try again.","tags":["general"]}
+{"id":"KB-GEN-002","title":"Network issue","content":"Check network connection and retry.","tags":["general"]}
+{"id":"KB-GEN-003","title":"Cache clearing","content":"Clear app cache from settings.","tags":["general"]}
+{"id":"KB-GEN-004","title":"Update app","content":"Install latest app version from store.","tags":["general"]}
